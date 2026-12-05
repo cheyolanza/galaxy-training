@@ -1,0 +1,46 @@
+# Compilación
+[Bb]in/
+[Oo]bj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Archivos generados por .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/ServiceDependencies/
+**/Properties/PublishProfiles/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# Publicación y despliegue
+publish/
+Publish/
+
+# Secretos locales
+secrets.json
+appsettings.*.local.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code: conserva la configuración compartida del proyecto
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
