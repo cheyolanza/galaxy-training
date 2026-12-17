@@ -21,3 +21,7 @@ string etiqueta = alias ?? "Sin alias";
 int longitud = alias?.Length ?? 0 ;
 int unidades2 = stock ?? 0;
 Console.WriteLine($"Unidades {longitud}");
+
+// el ! le dice al compilador q evite el warning
+
+
